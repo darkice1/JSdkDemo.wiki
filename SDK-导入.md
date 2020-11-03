@@ -1,4 +1,4 @@
-把jsdk-release.aar复制到项目中，复制如下内容到AndroidManifest.xml
+复制如下内容到AndroidManifest.xml
 ```xml
    <uses-permission android:name="android.permission.INTERNET"/>
    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
