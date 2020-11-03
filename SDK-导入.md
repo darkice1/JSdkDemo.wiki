@@ -7,3 +7,16 @@
    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
 ```
+在`project`的`build.gradle` `repositories`加入
+```gradle
+maven { url 'http://nexus.51tuiyi.com/repository/maven-releases/' }
+```
+在`app`的`dependencies` `build.gradle`加入
+```gradle
+implementation 'com.tuiyi.sdk:jsdk-oaid:1.0.0'
+```
+或不含oaid
+```gradle
+implementation 'com.tuiyi.sdk:jsdk:1.0.0'
+```
+- [[OAID支持]]
