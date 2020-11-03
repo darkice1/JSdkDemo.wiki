@@ -1,9 +1,13 @@
 本`SDK`已支持`OAID`。  
-无需单独导入`msa_mdid`。  
-可以直接使用`msa_mdid`全部的自带功能。  
-可以使用
+无需单独导入`OAID相关配置`。  
+可以直接使用`OAID`全部的自带功能。  
+在项目`application` `oncreate`加入
+```java
+OaidManager.getOaid(this)
+```
+使用的时候通过
 ```java 
-OaidManager. getOaid(Context context)
+String oaid = OaidManager.getOaid(Context context)
 ```
 查看返回`OAID`。  
 **特别注意事项  
