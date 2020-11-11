@@ -1,4 +1,3 @@
-# AiMobi SDK 使用说明
 
 [1.	SDK 导入](https://github.com/darkice1/JSdkDemo/wiki/SDK-%E5%AF%BC%E5%85%A5)
 
