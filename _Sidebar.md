@@ -7,9 +7,9 @@
 
 [4.	插屏广告代码说明](https://github.com/darkice1/JSdkDemo/wiki/%E6%8F%92%E5%B1%8F%E5%B9%BF%E5%91%8A%E4%BB%A3%E7%A0%81%E8%AF%B4%E6%98%8E)
 
-[5.	回调接口JyAdListener2说明](https://github.com/darkice1/JSdkDemo/wiki/%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3JyAdListener2%E8%AF%B4%E6%98%8E)
+[5.	原生自渲染素材接口说明](https://github.com/darkice1/JSdkDemo/wiki/%E5%8E%9F%E7%94%9F%E8%87%AA%E6%B8%B2%E6%9F%93%E7%B4%A0%E6%9D%90%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
 
-[6.	原生自渲染素材接口说明](https://github.com/darkice1/JSdkDemo/wiki/%E5%8E%9F%E7%94%9F%E8%87%AA%E6%B8%B2%E6%9F%93%E7%B4%A0%E6%9D%90%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
+[6.	回调接口JyAdListener2说明](https://github.com/darkice1/JSdkDemo/wiki/%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3JyAdListener2%E8%AF%B4%E6%98%8E)
 
 [7.	JyNative 方法说明](https://github.com/darkice1/JSdkDemo/wiki/JyNative-%E6%96%B9%E6%B3%95%E8%AF%B4%E6%98%8E)
 
