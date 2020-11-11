@@ -2,7 +2,7 @@
 [1.	SDK 导入](https://github.com/darkice1/JSdkDemo/wiki/SDK-%E5%AF%BC%E5%85%A5)
 
 [2.	普通广告代码说明](https://github.com/darkice1/JSdkDemo/wiki/%E6%99%AE%E9%80%9A%E5%B9%BF%E5%91%8A%E4%BB%A3%E7%A0%81%E8%AF%B4%E6%98%8E)
-
+[2.	开屏广告代码说明](https://github.com/darkice1/JSdkDemo/wiki/%E5%BC%80%E5%B1%8F%E5%B9%BF%E5%91%8A%E4%BB%A3%E7%A0%81%E8%AF%B4%E6%98%8E）
 [3.	插屏广告代码说明](https://github.com/darkice1/JSdkDemo/wiki/%E6%8F%92%E5%B1%8F%E5%B9%BF%E5%91%8A%E4%BB%A3%E7%A0%81%E8%AF%B4%E6%98%8E)
 
 [4.	回调接口JyAdListener2说明](https://github.com/darkice1/JSdkDemo/wiki/%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3JyAdListener2%E8%AF%B4%E6%98%8E)
