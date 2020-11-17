@@ -7,6 +7,11 @@
    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
 ```
+在application标签下添加
+```xml
+android:requestLegacyExternalStorage="true"
+android:usesCleartextTraffic="true"
+```
 在`project`的`build.gradle` `repositories`加入
 ```gradle
 maven { url 'http://nexus.51tuiyi.com/repository/maven-releases/' }
