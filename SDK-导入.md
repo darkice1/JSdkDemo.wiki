@@ -16,11 +16,11 @@ android:usesCleartextTraffic="true"
 ```gradle
 maven { url 'http://nexus.51tuiyi.com/repository/maven-releases/' }
 ```
-在`app`的`dependencies` `build.gradle`加入
+在`app`的`dependencies` `build.gradle`加入 （oaid集成1.0.23）
 ```gradle
 implementation 'com.tuiyi.sdk:jsdk-oaid:1.0.4'
 ```
-或不含oaid
+或不含oaid (oaid版本支持1.0.10 到 1.0.23)
 ```gradle
 implementation 'com.tuiyi.sdk:jsdk:1.0.4'
 ```
