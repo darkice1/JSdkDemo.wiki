@@ -18,10 +18,10 @@ maven { url 'http://nexus.51tuiyi.com/repository/maven-releases/' }
 ```
 在`app`的`dependencies` `build.gradle`加入 （oaid集成1.0.23）
 ```gradle
-implementation 'com.tuiyi.sdk:jsdk-oaid:1.0.4'
+implementation 'com.tuiyi.sdk:jsdk-oaid:1.0.5'
 ```
 或不含oaid (oaid推荐使用版本 1.0.10 到 1.0.23)
 ```gradle
-implementation 'com.tuiyi.sdk:jsdk:1.0.4'
+implementation 'com.tuiyi.sdk:jsdk:1.0.5'
 ```
 - [[OAID支持]]
