@@ -22,6 +22,6 @@ implementation 'com.tuiyi.sdk:jsdk-oaid:1.0.6'
 ```
 或不含oaid (oaid推荐使用版本 1.0.10 到 1.0.23)
 ```gradle
-implementation 'com.tuiyi.sdk:jsdk:1.0.5'
+implementation 'com.tuiyi.sdk:jsdk:1.0.6'
 ```
 - [[OAID支持]]
