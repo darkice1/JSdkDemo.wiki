@@ -16,7 +16,6 @@ String oaid = OaidManager.getOaid(Context context)
 ![](https://github.com/darkice1/JSdkDemo/blob/master/img/clean_project.png)
 2. 同步Gradale  
 ![](https://github.com/darkice1/JSdkDemo/blob/master/img/sync_project.png)
-![](https://ss2.bdstatic.com/70cFvnSh_Q1YnxGkpoWK1HF6hhy/it/u=1730713693,2130926401&fm=26&gp=0.jpg)
 
 
 
