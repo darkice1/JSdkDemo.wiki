@@ -13,10 +13,8 @@ String oaid = OaidManager.getOaid(Context context)
 **特别注意事项  
 `Android Studio`可能存在缓存,建议更新`SDK`后进行以下操作。**
 1. 清理工程clean project  
-![](https://github.com/darkice1/JSdkDemo/blob/master/img/clean_project.png)
+![示例图（1）](https://github.com/darkice1/JSdkDemo/blob/master/img/clean_project.png)
 2. 同步Gradale  
-![](https://github.com/darkice1/JSdkDemo/blob/master/img/sync_project.png)
-![test](https://ss1.bdstatic.com/70cFvXSh_Q1YnxGkpoWK1HF6hhy/it/u=3363295869,2467511306&fm=26&gp=0.jpg)
-
+![示例图（2）](https://github.com/darkice1/JSdkDemo/blob/master/img/sync_project.png)
 
 
